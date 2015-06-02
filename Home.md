@@ -1,1 +1,1 @@
-Welcome to the util wiki!
+Well, not much to see here. There is a [development discussion page](Development-Discussion), though.
